@@ -18,13 +18,13 @@ Currently based in Spain, with a professional interest in the Irish tech sector.
 
 ---
 
-<!-- ### Selected Projects  
-- [**System Maintenance Automation**](link): Automation scripts in .NET to optimize performance.  
-- [**Secure ID Generator**](link): Java solution integrating QR codes with data security.  
-- [**Telegram Bot**](link): Chatbot implementation with Python and API interaction. 
+### Selected Projects  
+- [**Cultural Concierge AI**](https://github.com/MrsDaraCode/cultural-concierge-ai): An AI-powered cultural and professional assistan. 
+<!-- - [**Secure ID Generator**](link): Java solution integrating QR codes with data security.  
+- [**Telegram Bot**](link): Chatbot implementation with Python and API interaction.  -->
 
 ---
--->
+
 
 ### Connect  
 - [LinkedIn](https://www.linkedin.com/in/dara-andrés-lópez-934a66326)  
